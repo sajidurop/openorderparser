@@ -1,0 +1,17 @@
+{
+  "name": "openorderparser",
+  "version": "1.0.0",
+  "description": "OpenOrderParser: Parse messy DM order text into structured fields and a CSV row. In simple words: paste a customer's order message; get name, phone, items, amount, address. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "order parser",
+    "dm order to csv",
+    "whatsapp order format"
+  ]
+}

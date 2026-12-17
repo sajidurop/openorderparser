@@ -1,0 +1,12 @@
+{
+  "name": "OpenOrderParser",
+  "slug": "openorderparser",
+  "tagline": "Parse messy DM order text into structured fields and a CSV row.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://growinsta.alltoolfree.site",
+  "related_page": "https://growinsta.alltoolfree.site",
+  "primary": "#dc2626",
+  "accent": "#fee2e2",
+  "initials": "OO"
+}
